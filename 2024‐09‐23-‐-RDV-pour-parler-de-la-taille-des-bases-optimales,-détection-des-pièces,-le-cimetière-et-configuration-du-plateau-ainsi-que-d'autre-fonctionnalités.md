@@ -15,24 +15,41 @@ Considérons la tour par exemple. La tour ne se déplace qu'en ligne droite. Ell
 
 ![Mouvement Tour](https://github.com/user-attachments/assets/fb94b4c7-819b-435b-88bf-1e1be379a56c)
 
-Nous voilà donc au moins avec une borne maximale pour le diamètre d'une pièce. Seulement, si on venait à utiliser cette taille pour la tour, cela viendrais strictement limiter la taille des autres pièces.
+Nous voilà donc au moins avec une borne maximale pour le diamètre d'une pièce. Seulement, si on venait à utiliser cette taille pour la tour, cela viendrait strictement limiter la taille des autres pièces.
 
- Si par exemple, un fou souhaiterait se déplacer entre 2 tour côte-à-côte, nous pouvons assez facilement calculer la taille maximale de ce dernier afin qu'il passe sans problème.
+Si par exemple, un fou souhaiterait se déplacer entre 2 tours côte à côte, nous pouvons assez facilement calculer la taille maximale de ce dernier afin qu'il passe sans problème.
 
 ![MOUVEMENT FOU ENTRE TOURS](https://github.com/user-attachments/assets/d724fb4d-e124-4dc4-ba40-c2b824b7833e)
 
 > * Si nous considérons la taille d'une case étant égale à 1, sa diagonal vaut √2
-> * Le diamètre d'une tour dans cette exemple est de 1, donc la diagonal qui reste non occupé par la pièces vaut (√2-1)/2
+> * Le diamètre d'une tour dans cet exemple est de 1, donc la diagonal qui reste non occupé par la pièce vaut (√2-1)/2
 > * Nous multiplions ce résultat par 2, car c'est le même en face de l'autre tour : √2-1
 > * Ce qui nous donne un espace de libre de √2-1 (≈0.41) permettant au fou de se déplacer entre les 2 tours
 
 ![espace entre 2 tours](https://github.com/user-attachments/assets/6df79f20-702d-4c21-bf8e-98bb6a575a7e)
 
-Donc, si la tour venait à faire un diamètre de 1, toutes les pièces ayant des mouvements diagonaux (Pion, Cavalier, Fou, Dame, Roi) doivent avoir au **MAXIMUM** un diamétre 40% celui de la tour...
+Donc, si la tour venait à faire un diamètre de 1, toutes les pièces ayant des mouvements diagonaux (Pion, Cavalier, Fou, Dame, Roi) devraient avoir au **MAXIMUM** un diametre 40% celui de la tour...
 
-Ça n'est pas esthetiquement plaisant.
+Ça n'est pas esthétiquement plaisant.
 
-Aussi, rapellez vous. J'ai precedement parlé du déplacement normal de la tour car en réalité, la tour aura besoin de se déplacer diagonalement aussi. Et oui! Lorsqu'elle est en jeu, aucun problème. Cependant, lorsqu'une tour vient à être éliminée du plateau, elle doit faire son chemin **toute seule aussi** vers le cimetière. Ce chemin peut-être obstrué par d'autres pièces, nécessitant un déplacement diagonal pour arriver à destination.
+Aussi, rappelez-vous. J'ai précédemment parlé du déplacement normal de la tour, car en réalité, la tour aura besoin de se déplacer diagonalement aussi. Et oui! Lorsqu'elle est en jeu, aucun problème. Cependant, lorsqu'une tour vient d'être éliminée du plateau, elle doit faire son chemin **toute seule aussi** vers le cimetière. Ce chemin peut-être obstrué par d'autres pièces, nécessitant un déplacement diagonal pour arriver à destination.
+
+Donc, si nous pouvons déterminer la taille maximale pour une pièce qui permet à toutes les autres de passer dans sa diagonal **ainsi qu'elle même**, nous aurons alors le diamètre maximal qu'une pièce peut-être sur le plateau afin que tout mouvement ne soit pas gêné. Calculons donc la taille qui permettrait à une pièce de passer entre elle-même.
+
+> * Prenons la pièce P de diamètre x
+> * Comme expliqué précédemment, l'espace libre entre deux pièces est égal à √2-x dans ce cas-ci
+> * Maintenant, nous voulons assurer que x puisse passer, nous établissons donc cette relation : √2-x = x
+> * Après une simple manipulation, nous nous retrouvons avec **x = √2/2 ≈ 0.71**
+
+Et voici! La plus grande pièce peut faire 70% la taille de la case afin que chaque autre pièce puisse passer. Pour assurer une harmonie visuelle, nous prendrons des tailles légèrement plus petites pour les autres pièces afin de respecter leurs importances relatives.
+
+### Conclusion
+Après argumentation et calcul, voici les tailles définies pour les bases des pièces:
+
+* **Tours : 70% de la case**
+* **Dames & Rois : 65% de la case**
+* **Cavaliers et Fous : 60% de la case**
+* **Pions : 55% de la case**
 
 
 ***
