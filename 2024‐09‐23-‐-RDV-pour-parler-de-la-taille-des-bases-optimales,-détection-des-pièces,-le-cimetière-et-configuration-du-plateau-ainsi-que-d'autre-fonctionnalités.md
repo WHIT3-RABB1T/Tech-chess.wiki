@@ -28,8 +28,11 @@ Nous voilà donc au moins avec une borne maximale pour le diamètre d'une pièce
 
 ![espace entre 2 tours](https://github.com/user-attachments/assets/6df79f20-702d-4c21-bf8e-98bb6a575a7e)
 
+Donc, si la tour venait à faire un diamètre de 1, toutes les pièces ayant des mouvements diagonaux (Pion, Cavalier, Fou, Dame, Roi) doivent avoir au **MAXIMUM** un diamétre 40% celui de la tour...
 
+Ça n'est pas esthetiquement plaisant.
 
+Aussi, rapellez vous. J'ai precedement parlé du déplacement normal de la tour car en réalité, la tour aura besoin de se déplacer diagonalement aussi. Et oui! Lorsqu'elle est en jeu, aucun problème. Cependant, lorsqu'une tour vient à être éliminée du plateau, elle doit faire son chemin **toute seule aussi** vers le cimetière. Ce chemin peut-être obstrué par d'autres pièces, nécessitant un déplacement diagonal pour arriver à destination.
 
 
 ***
