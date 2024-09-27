@@ -22,7 +22,7 @@ Si par exemple, un fou souhaiterait se déplacer entre 2 tours côte à côte, n
 ![MOUVEMENT FOU ENTRE TOURS](https://github.com/user-attachments/assets/d724fb4d-e124-4dc4-ba40-c2b824b7833e)
 
 > * Si nous considérons la taille d'une case étant égale à 1, sa diagonal vaut √2
-> * Le diamètre d'une tour dans cet exemple est de 1, donc la diagonal qui reste non occupé par la pièce vaut (√2-1)/2
+> * Le diamètre d'une tour dans cet exemple est de 1, donc la diagonal qui reste non occupée par la pièce vaut (√2-1)/2
 > * Nous multiplions ce résultat par 2, car c'est le même en face de l'autre tour : √2-1
 > * Ce qui nous donne un espace de libre de √2-1 (≈0.41) permettant au fou de se déplacer entre les 2 tours
 
