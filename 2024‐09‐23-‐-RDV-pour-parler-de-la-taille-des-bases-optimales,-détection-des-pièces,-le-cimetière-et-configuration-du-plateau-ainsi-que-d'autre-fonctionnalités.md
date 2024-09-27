@@ -41,7 +41,7 @@ Donc, si nous pouvons déterminer la taille maximale d'une pièce qui permet à 
 > * Maintenant, nous voulons assurer que x puisse passer, nous établissons donc cette relation : √2-x = x
 > * Après une simple manipulation, nous nous retrouvons avec **x = √2/2 ≈ 0.71**
 
-Et voici! La plus grande pièce peut faire 70% la taille de la case afin que chaque autre pièce puisse passer. Pour assurer une harmonie visuelle, nous prendrons des tailles légèrement plus petites pour les autres pièces afin de respecter leurs importances relatives.
+Et voici! La plus grande pièce peut faire 70% la taille de la case afin que chaques autres pièces puisse passer. Pour assurer une harmonie visuelle, nous prendrons des tailles légèrement plus petites pour les autres pièces afin de respecter leurs importances relatives.
 
 ### Conclusion
 Après argumentation et calcul, voici les tailles définies pour les bases des pièces:
