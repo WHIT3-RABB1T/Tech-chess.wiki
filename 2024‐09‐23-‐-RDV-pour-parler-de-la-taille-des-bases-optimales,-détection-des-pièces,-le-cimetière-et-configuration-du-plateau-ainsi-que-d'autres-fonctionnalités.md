@@ -67,12 +67,13 @@ Voici donc le problème auquel nous faisons face:
 2. Un bras robotique à l'extérieur du plateau qui effectuerait le mouvement sur des pièces inertes
 3. Un électroaimant se déplaçant sous le plateau avec un système de rails
 
-Analysons chaqune de ces solutions pour trouer la meilleur.
+Analysons chaqune de ces solutions pour trouver la meilleur.
 
 La première, des pièces robotiques qui se déplacent indépendamment semblent tout de suite bien trop complexe. Chacune des pièces nécessiterait un moteur, une batterie, un module Bluetooth ou wifi pour communiquer avec l'ordinateur et plein d'autres composants de la sorte. Elles auraient toutes besoin d'être chargées pour pouvoir jouer et si une tombe en panne ou est a cours de batterie, le jeu est forcé de s'arrêter. Cela coûterais bien trop cher, sans parler de la complexité de développement pour gérer l'échange d'informations et le déplacement de 32 robots simultanément.
 
 Numéro deux, le bras robotique. Un petit peu plus raisonnable. C'est quand même 31 robots en moins à gérer ! L'utilisation d'un bras articulé pourrait s'avérer intéressante malgré plusieurs inconvénients. Premièrement, il serait encombrant. Pour avoir la possibilité d'attendre tout le plateau, il faudrait soit un système de rails suspendus au-dessus de l'échiquier avec une "main" en lévitation au-dessus, ou un bras articulé ancré au bord du plateau. Il nécessiterait tout deux de plusieurs moteurs précis et de calcul de cinématique inverse. L'esthétique robot est intéressant, mais l'encombrement qui vient avec est un gros désavantage, à l'inverse de la dernière solution, qui est bien plus discrète.
 
+Troisième solution, un électroaimant placé sur un systeme de rail sous le plateau déplacant des pièces aimantées. Ce système serait discret. Avec un chariot pouvant se déplacer à toutes les coordonées du plateau, il suffirait d'alluer ou d'éteindre l'aimant afin d'engager ou désengager une pièces et la manipuler sur la surface du plateau. Le probléme est que l'aimant doit etre sufissament puissant et proche des pièces pour fonctionner. Aussi, lors d'un déplacement, une pièces pourrait venir à avoir des rotations aléatoires sur elles même, se qui serait étrange visuellement. Chaque pièces devrait être équip
 
 ***
 
