@@ -15,6 +15,22 @@ Considérons la tour par exemple. La tour ne se déplace qu'en ligne droite. Ell
 
 ![Mouvement Tour](https://github.com/user-attachments/assets/fb94b4c7-819b-435b-88bf-1e1be379a56c)
 
+Nous voilà donc au moins avec une borne maximale pour le diamètre d'une pièce. Seulement, si on venait à utiliser cette taille pour la tour, cela viendrais strictement limiter la taille des autres pièces.
+
+ Si par exemple, un fou souhaiterait se déplacer entre 2 tour côte-à-côte, nous pouvons assez facilement calculer la taille maximale de ce dernier afin qu'il passe sans problème.
+
+![MOUVEMENT FOU ENTRE TOURS](https://github.com/user-attachments/assets/d724fb4d-e124-4dc4-ba40-c2b824b7833e)
+
+> * Si nous considérons la taille d'une case étant égale à 1, sa diagonal vaut √2
+> * Le diamètre d'une tour dans cette exemple est de 1, donc la diagonal qui reste non occupé par la pièces vaut (√2-1)/2
+> * Nous multiplions ce résultat par 2, car c'est le même en face de l'autre tour : √2-1
+> * Ce qui nous donne un espace de libre de √2-1 (≈0.41) permettant au fou de se déplacer entre les 2 tours
+
+![espace entre 2 tours](https://github.com/user-attachments/assets/6df79f20-702d-4c21-bf8e-98bb6a575a7e)
+
+
+
+
 
 ***
 
