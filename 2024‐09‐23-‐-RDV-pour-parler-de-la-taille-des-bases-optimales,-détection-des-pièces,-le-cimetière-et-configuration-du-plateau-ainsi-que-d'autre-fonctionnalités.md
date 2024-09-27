@@ -60,14 +60,20 @@ Si les pièces doivent se déplacer toutes seules, nous avons comme l'impression
 Voici donc le problème auquel nous faisons face:
 > Quel système devons nous utiliser pour que les pièces se déplacent toutes seules? Prenons en compte, la facilité de construction, le coût, la facilité de développement ainsi que l'ergonomie et la jouabilité du plateau.
 
-### La réfexion
+### La réflexion
 3 systèmes sont immédiatement évidents lorsqu'on souhaite résoudre ce problème.
 
 1. Des pièces robotiques qui se déplaceraient indépendamment
 2. Un bras robotique à l'extérieur du plateau qui effectuerait le mouvement sur des pièces inertes
 3. Un électroaimant se déplaçant sous le plateau avec un système de rails
 
-Analysons chaqune de ces solutions.
+Analysons chaqune de ces solutions pour trouer la meilleur.
+
+La première, des pièces robotiques qui se déplacent indépendamment semblent tout de suite bien trop complexe. Chacune des pièces nécessiterait un moteur, une batterie, un module Bluetooth ou wifi pour communiquer avec l'ordinateur et plein d'autres composants de la sorte. Elles auraient toutes besoin d'être chargées pour pouvoir jouer et si une tombe en panne ou est a cours de batterie, le jeu est forcé de s'arrêter. Cela coûterais bien trop cher, sans parler de la complexité de développement pour gérer l'échange d'informations et le déplacement de 32 robots simultanément.
+
+Numéro deux, le bras robotique. Un petit peu plus raisonnable. C'est quand même 31 robots en moins à gérer ! L'utilisation d'un bras articulé pourrait s'avérer intéressante malgré plusieurs inconvénients. Premièrement, il serait encombrant. Pour avoir la possibilité d'attendre tout le plateau, il faudrait soit un système de rails suspendus au-dessus de l'échiquier avec une "main" en lévitation au-dessus, ou un bras articulé ancré au bord du plateau. Il nécessiterait tout deux de plusieurs moteurs précis et de calcul de cinématique inverse. L'esthétique robot est intéressant, mais l'encombrement qui vient avec est un gros désavantage, à l'inverse de la dernière solution, qui est bien plus discrète.
+
+
 ***
 
 ## Détection des pièces
