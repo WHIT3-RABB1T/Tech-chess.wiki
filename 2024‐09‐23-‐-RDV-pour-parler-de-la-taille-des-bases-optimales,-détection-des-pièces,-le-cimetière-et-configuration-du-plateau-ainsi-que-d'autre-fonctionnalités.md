@@ -34,7 +34,7 @@ Donc, si la tour venait à faire un diamètre de 1, toutes les pièces ayant des
 
 Aussi, rappelez-vous. J'ai précédemment parlé du déplacement normal de la tour, car en réalité, la tour aura besoin de se déplacer diagonalement aussi. Et oui! Lorsqu'elle est en jeu, aucun problème. Cependant, lorsqu'une tour vient d'être éliminée du plateau, elle doit faire son chemin **toute seule aussi** vers le cimetière. Ce chemin peut-être obstrué par d'autres pièces, nécessitant un déplacement diagonal pour arriver à destination.
 
-Donc, si nous pouvons déterminer la taille maximale pour une pièce qui permet à toutes les autres de passer dans sa diagonal **ainsi qu'elle même**, nous aurons alors le diamètre maximal qu'une pièce peut-être sur le plateau afin que tout mouvement ne soit pas gêné. Calculons donc la taille qui permettrait à une pièce de passer entre elle-même.
+Donc, si nous pouvons déterminer la taille maximale d'une pièce qui permet à toutes les autres de passer dans sa diagonal **ainsi qu'elle même**, nous aurons alors le diamètre maximal qu'une pièce peut-être sur le plateau afin que tout mouvement ne soit pas gêné. Calculons donc la taille qui permettrait à une pièce de passer entre elle-même.
 
 > * Prenons la pièce P de diamètre x
 > * Comme expliqué précédemment, l'espace libre entre deux pièces est égal à √2-x dans ce cas-ci
