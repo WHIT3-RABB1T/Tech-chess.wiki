@@ -24,7 +24,7 @@ Si par exemple, un fou souhaiterait se déplacer entre 2 tours côte à côte, n
 > * Si nous considérons la taille d'une case étant égale à 1, sa diagonal vaut √2
 > * Le diamètre d'une tour dans cet exemple est de 1, donc la diagonal qui reste non occupée par la pièce vaut (√2-1)/2
 > * Nous multiplions ce résultat par 2, car c'est le même en face de l'autre tour : √2-1
-> * Ce qui nous donne un espace de libre de √2-1 (≈0.41) permettant au fou de se déplacer entre les 2 tours
+> * Ce qui nous donne un espace libre de √2-1 (≈0.41) permettant au fou de se déplacer entre les 2 tours
 
 ![espace entre 2 tours](https://github.com/user-attachments/assets/6df79f20-702d-4c21-bf8e-98bb6a575a7e)
 
