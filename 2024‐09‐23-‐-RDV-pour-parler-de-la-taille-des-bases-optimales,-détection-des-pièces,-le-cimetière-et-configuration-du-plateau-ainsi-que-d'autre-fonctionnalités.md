@@ -1,4 +1,4 @@
-# 2024/09/23
+# 2024-09-23
 _présent : Nathan Gorga, Pascal Gorga_
 
 ## Taille des bases des pièces
