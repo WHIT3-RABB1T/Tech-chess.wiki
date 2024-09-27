@@ -51,11 +51,23 @@ Après argumentation et calcul, voici les tailles définies pour les bases des p
 * **Cavaliers et Fous : 60% de la case**
 * **Pions : 55% de la case**
 
-
 ***
 
 ## Mouvement des pièces
+### Le problème
+Si les pièces doivent se déplacer toutes seules, nous avons comme l'impression qu'elles ne le feront pas par magie. Nous devons concevoir un moyen pour elles de faire ainsi.
 
+Voici donc le problème auquel nous faisons face:
+> Quel système devons nous utiliser pour que les pièces se déplacent toutes seules? Prenons en compte, la facilité de construction, le coût, la facilité de développement ainsi que l'ergonomie et la jouabilité du plateau.
+
+### La réfexion
+3 systèmes sont immédiatement évidents lorsqu'on souhaite résoudre ce problème.
+
+1. Des pièces robotiques qui se déplaceraient indépendamment
+2. Un bras robotique à l'extérieur du plateau qui effectuerait le mouvement sur des pièces inertes
+3. Un électroaimant se déplaçant sous le plateau avec un système de rails
+
+Analysons chaqune de ces solutions.
 ***
 
 ## Détection des pièces
