@@ -8,6 +8,11 @@ L'objectif premier de ce plateau, est que les pièces se déplacent "toutes seul
 Voilà donc l'énoncé auquel nous devons trouver une solution:
 > Afin que les pièces puissent glisser sans obstruction sur le plateau, quelle devrait être la taille de ces bases pour éviter les collisions? Il est également souhaité que les tailles soit relativement cohérentes à l'importance de la pièce. (un pion ne devrait pas être plus gros qu'une tour, ou encore de même taille)
 
+### La réflexion
+Pour s'attaquer à ce problème, nous devons déjà comprendre et anticiper tous les mouvements qui vont se produire sur l'échiquier. Ces mouvements impliqueront ensuite la taille nécessaire des pièces.
+
+Considérons la tour par exemple. La tour ne se déplace qu'en ligne droite. Elle n'aura donc pas besoin de se faufiler entre d'autres pièces pour ces déplacements normaux (je dis bien normaux, vous allez comprendre...). Nous pouvons donc conclure que le diamètre maximal d'une tour peut-être égal à la largeur d'une case. Ceci ne gênera en rien le déplacement de la tour.
+
 ***
 
 ## Mouvement des pièces
