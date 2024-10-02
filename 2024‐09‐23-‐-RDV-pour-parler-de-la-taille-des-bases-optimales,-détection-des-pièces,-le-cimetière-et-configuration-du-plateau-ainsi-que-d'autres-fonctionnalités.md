@@ -89,19 +89,49 @@ Le problème de détection des pièces n'est pas un qu'on est obligé d'abordé 
 
 ### La réflexion
 
-Comme expliquais dans l'introduction de cette section, le problème est en deux parties. La détection et l'identification. Commençons d'abord par la détection.
+Comme expliqué dans l'introduction de cette section, le problème est en deux parties. La détection et l'identification. Commençons d'abord par la détection.
 
-Pour la détection des pièces, il suffit de connaitre la présence ou non d'une pièce sur une case. Pour se faire, il y a plusieurd moyen, mais la décision majeur va en venir au choix du capteurs utilisé pour cette detection. Voici toutes les possibilités:
+Pour la détection des pièces, il suffit de connaître la présence ou non d'une pièce sur une case. Pour ce faire, il y a plusieurs moyens, mais la décision majeure va en venir au choix du capteur utilisé pour cette détection. Voici toutes les possibilités :
 
 1. Capteur de pression sous la case
 2. Contact sec exposé sur la case
 3. Capteur de lumière (LDR) sous la case
 4. ILS (Reed switch) sous la case
-5. Camera au dessus du plateau
-6. QR code sous chaque pièce avec lecteur dous la case
-7. Capteur de magnetisme (effect hall)
+5. Camera au-dessus du plateau
+6. QR code sous chaque pièce avec lecteur sous la case
+7. Capteur de magnétisme (effet hall)
 
-Voici les 7 types de capteurs auquels nous avons réfléchis pour survenir à ce besoin de détection.
+Voici les 7 types de capteurs auxquels nous avons réfléchi pour survenir à ce besoin de détection.
+Sans rentrer dans les détails, comment ils fonctionneraient ainsi que les inconvénients que ça apporterait.
+
+1. Capteur de pression
+
+Chaque case est équipée d'un capteur de pression. Avant de déplacer une pièce, le joueur doit appuyer sur cette pièce, la déplacer à la case voulue, et appuyer sur cette case pour indiquer la fin de son mouvement. Cette méthode est encombrante et saccade beaucoup le "flow" du jeu.
+
+2. Contact sec
+
+Chaque case contient dans son périmètre deux électrodes exposées, lorsqu'une pièce avec un petit composant conducteur se pose sur cette case, le circuit se ferme, le courant passe, indiquant la présence d'une pièce sur la case. L'inconvénient est que les électrodes exposées endommagent l'esthétique du plateau. La pièce doit également être bien placée pour assurer une bonne conductivité. Au fil du temps, les électrodes pourraient aussi se salir et moins bien conduire le courant.
+
+3. Capteur de lumière
+
+Chaque case est perforée avec un capteur de lumière en dessous. Lorsque une pièce est placée sur cette case, le capteur est dans l'obscurité et sait qu'il y a une pièce sur cette case. L'inconvénient est que cela change l'esthétique du plateau. Jouer dans un endroit peu éclairé peu causer des problèmes aussi.
+
+4. ILS 
+
+Chaque case possède un ILS (Reed Switch) pour détecter le magnétisme d'une pièce. Lorsqu'une pièce ayant un aimant dans sa base se pose sur la case, elle ferme le circuit et le courant passe. Les inconvénients sont que chaque case doit avoir un aimant, les ILS, étant devenus principalement obsolètes sont assez chers. Ils sont aussi relativement volumineux et pourraient gêner le déplacement de l'aimant sous le plateau. L'électroaimant agissant sur les ILS n'est pas forcément un souci, car nous pouvons programmer le plateau d'ignorer les signaux venant des ILS pendant la phase de mouvements du chariot.
+
+5. Caméra
+
+Une camera est placée au-dessus du plateau, surveillant chaque mouvement des pièces et relayant cette information au plateau. L'inconvénient et que ça rajoute une complexité qui n'est pas nécessaire à la production, la caméra coûte cher et la détection par image peut mal se passer dans plein de cas différent (objectif sal, erreur du joueur, pièce mal placée sur le plateau...)
+
+6. QR code sous les pièces.
+
+Chaque pièce possède un QR code sous sa base, permettant de résoudre à la fois le problème d'identification ainsi que de la détection. Cependant, le lecteur de QR code de petite taille sons très chers, encore plus si nous devons peupler le plateau entier.
+
+7. Capteur de magnétisme
+
+Chaque pièce possède un aimant dans ça base, et un capteur de magnétisme est placé sous la case. Moins cher et plus petit que l'ILS, il serait idéal à placer sous le plateau. L'aimant sous la pièce servirait à la fois, a la détection tout comme au mouvement par le chariot.
+
 ***
 
 ## Cimetière
