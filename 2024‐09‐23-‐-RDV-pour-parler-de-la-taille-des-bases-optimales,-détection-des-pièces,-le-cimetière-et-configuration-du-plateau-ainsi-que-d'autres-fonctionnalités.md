@@ -87,7 +87,21 @@ Après l'argumentation présentée ci-dessus, le choix du déplacement des pièc
 Le problème de détection des pièces n'est pas un qu'on est obligé d'abordé si nous voulons utiliser le Tech CHESS **uniquement** pour joueur aux échecs dit "classique". La raison pour ça, est que le plateau nécessite de savoir **OÙ** sont les pièces, pas forcément **QUELS** sont les pièces. Dans une partie classique, le plateau commence tout le temps de la même manière. Il suffit donc simplement de connaître la position initiale de chaque pièce et de suivre un a un leurs mouvements pour savoir où elles sont. Cependant, nous voulons faire en sorte que Tech CHESS soit le plus flexible possible, permettant aux joueurs de faire des modes de jeux différents ou jouer à des puzzles d'échecs par exemple. Pour cela, nous devons pouvoir communiquer au processeur, non seulement la position des pièces, mais aussi leurs identités. Voici donc le problème que nous essaieront de résoudre dans cette section :
 > Afin que le plateau puisse savoir la position tout comme l'identité des pièces qui occupent les cases, Quels systéme de détection devont nous employer pour la position **ET** l'identité?
 
+### La réflexion
 
+Comme expliquais dans l'introduction de cette section, le problème est en deux parties. La détection et l'identification. Commençons d'abord par la détection.
+
+Pour la détection des pièces, il suffit de connaitre la présence ou non d'une pièce sur une case. Pour se faire, il y a plusieurd moyen, mais la décision majeur va en venir au choix du capteurs utilisé pour cette detection. Voici toutes les possibilités:
+
+1. Capteur de pression sous la case
+2. Contact sec exposé sur la case
+3. Capteur de lumière (LDR) sous la case
+4. ILS (Reed switch) sous la case
+5. Camera au dessus du plateau
+6. QR code sous chaque pièce avec lecteur dous la case
+7. Capteur de magnetisme (effect hall)
+
+Voici les 7 types de capteurs auquels nous avons réfléchis pour survenir à ce besoin de détection.
 ***
 
 ## Cimetière
