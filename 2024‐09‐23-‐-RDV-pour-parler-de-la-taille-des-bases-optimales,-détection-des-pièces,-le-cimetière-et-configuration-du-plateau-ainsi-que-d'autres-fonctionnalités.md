@@ -73,11 +73,20 @@ La première, des pièces robotiques qui se déplacent indépendamment semblent 
 
 Numéro deux, le bras robotique. Un petit peu plus raisonnable. C'est quand même 31 robots en moins à gérer ! L'utilisation d'un bras articulé pourrait s'avérer intéressante malgré plusieurs inconvénients. Premièrement, il serait encombrant. Pour avoir la possibilité d'attendre tout le plateau, il faudrait soit un système de rails suspendus au-dessus de l'échiquier avec une "main" en lévitation au-dessus, ou un bras articulé ancré au bord du plateau. Il nécessiterait tout deux de plusieurs moteurs précis et de calcul de cinématique inverse. L'esthétique robot est intéressant, mais l'encombrement qui vient avec est un gros désavantage, à l'inverse de la dernière solution, qui est bien plus discrète.
 
-Troisième solution, un électroaimant placé sur un systeme de rail sous le plateau déplacant des pièces aimantées. Ce système serait discret. Avec un chariot pouvant se déplacer à toutes les coordonées du plateau, il suffirait d'allumer ou d'éteindre l'aimant afin d'engager ou désengager une pièces et la manipuler sur la surface du plateau. Le probléme est que l'aimant doit etre sufissament puissant et proche des pièces pour fonctionner. Aussi, lors d'un déplacement, une pièces pourrait venir à avoir des rotations aléatoires sur elles même, se qui serait étrange visuellement. Chaque pièces devrait être équipées d'un aimant ou objets sujets au effets magnétique. Cette solution, en comparaison avex les autres proposées est bien plus simple et répond mieux aux attentes.
+Troisième solution, un électroaimant placé sur un système de rail sous le plateau déplaçant des pièces aimantées. Ce système serait discret. Avec un chariot pouvant se déplacer à toutes les coordonnées du plateau, il suffirait d'allumer ou d'éteindre l'aimant afin d'engager ou désengager une pièce et la manipuler sur la surface du plateau. Le problème est que l'aimant doit être suffisamment puissant et proche des pièces pour fonctionner. Aussi, lors d'un déplacement, une pièce pourrait venir d'avoir des rotations aléatoires sur elles même, ce qui serait étrange visuellement. Chaque pièce devrait être équipée d'un aimant ou objets sujets aux effets magnétique. Cette solution, en comparaison avec les autres proposées est bien plus simple et répond mieux aux attentes.
+
+### Conclusion
+
+Après l'argumentation présentée ci-dessus, le choix du déplacement des pièces sera fait par un électroaimant se déplaçant à l'aide de rail sous le plateau de jeu.
 
 ***
 
 ## Détection des pièces
+### Le problème
+
+Le problème de détection des pièces n'est pas un qu'on est obligé d'abordé si nous voulons utiliser le Tech CHESS **uniquement** pour joueur aux échecs dit "classique". La raison pour ça, est que le plateau nécessite de savoir **OÙ** sont les pièces, pas forcément **QUELS** sont les pièces. Dans une partie classique, le plateau commence tout le temps de la même manière. Il suffit donc simplement de connaître la position initiale de chaque pièce et de suivre un a un leurs mouvements pour savoir où elles sont. Cependant, nous voulons faire en sorte que Tech CHESS soit le plus flexible possible, permettant aux joueurs de faire des modes de jeux différents ou jouer à des puzzles d'échecs par exemple. Pour cela, nous devons pouvoir communiquer au processeur, non seulement la position des pièces, mais aussi leurs identités. Voici donc le problème que nous essaieront de résoudre dans cette section :
+> Afin que le plateau puisse savoir la position tout comme l'identité des pièces qui occupent les cases, Quels systéme de détection devont nous employer pour la position **ET** l'identité?
+
 
 ***
 
