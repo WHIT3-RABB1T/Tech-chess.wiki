@@ -141,10 +141,27 @@ D'après les argumentations ci-dessus, le moyen le plus facile de détecter la p
 ## Cimetière
 ### Le problème
 
+Lors d'une partie d'echec, certaines pièces sont vouées à être éliminées. Nous devons donc prévoir un moyen automatique, propre et pratique pour gérer cette partie du jeu. Voici donc l'énoncé de cette section:
+> Afin de prévoir la sortie des pièces du plateau de jeu, quel systéme devont nous mettre en place pour assurer un bon déroulement de ce processus? De plus, comment devont nous agencer le plateau pour assurer l'accès facile des pièces à cette espace?
+
+### La reflexion
+
+Pour que les pièces puissent naviguer entre le cimetière et le plateau de jeu, nous devons prévoir une section du plateau dédiée uniquement à ce but. Cette section doit être constamment accessible quelle que soit la position de jeu du plateau. Cette section doit également être assez spacieuse pour accommoder toutes les pièces possibles qui peuvent se faire éliminer. En prenant en compte que les rois ne peuvent pas sortir du plateau et qu'il faut au minimum une pièce autre que rois sur le plateau pour ne pas assurer le match nul, le cimetière doit pouvoir accommoder 29 pièces en tout.
+
+Pour ce qui est du problème de l'accessibilité, il est difficile de placer le cimetière de manière à ce qu'il soit accessible quelle que soit la position du plateau. En prenant en compte la taille de la base des pièces, il est toujours possible de mettre sur le plateau une position qui gênerait l'accès à l'espace réservé au repos des pièces. Cependant, cela ne veut pas dire que le cimetière en soit est une mauvaise idée. Nous pouvons programmer le plateau pour dégager le passage une fois qu'une pièce est éliminée si le chemin est bloqué. Si une pièce gêne le passage dune autre vers le cimetière, nous pouvons donner l'indication au chariot de légèrement décaler cette première pour permettre à la pièce décédée de se faufiler vers le cimetière. Une fois cette opération complétée, la pièce serait remise à sa position initiale et tout proprement.
+
+Finalement, pour ce qui est de la dimension du cimetière - nous avons déjà expliqué combien de pièces maximum le cimetière doit accommoder. Pour avoir une facilité de navigation dans cette section, nous devons anticiper large et permettre au cimetière d'être plein et spacieux à la fois. Prévoyons donc 3 colonnes que l'on peut remplir de pièces mortes. Cet espace ne sera pas plein, car les pièces seront plus serrées que sur le plateau.
+
+### Conclusion
+
+Pour conclure, le cimetière sera large de 3 cases et longs de 8. Nous programmerons aussi un protocole de "déblayage" pour faire le passage nécessaire pour la pièce qui vient d'être éliminée.
 
 ***
 
 ## Configuration du plateau
+### Le problème
+
+Le plateau de jeu doit pouvoir contenir en écran tactile, le plateau de jeu, le cimetiere, une enceinte, l'ordinateur de bord, un module WiFi, un module Bluetooth, une barre d'évaluation LED, le mécanisme de mouvement, le systéme de détection des pieces...
 
 ***
 
