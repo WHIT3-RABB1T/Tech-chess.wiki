@@ -132,9 +132,15 @@ Chaque pièce possède un QR code sous sa base, permettant de résoudre à la fo
 
 Chaque pièce possède un aimant dans ça base, et un capteur de magnétisme est placé sous la case. Moins cher et plus petit que l'ILS, il serait idéal à placer sous le plateau. L'aimant sous la pièce servirait à la fois, a la détection tout comme au mouvement par le chariot.
 
+### Conclusion
+
+D'après les argumentations ci-dessus, le moyen le plus facile de détecter la présence de pièces d'échec serait d'utiliser des capteurs de magnétisme à effet Hall. L'ILS était numéro deux, seulement son coût et sa taille le rende moins désirable comme option.
+
 ***
 
 ## Cimetière
+### Le problème
+
 
 ***
 
